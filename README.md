@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-* 🎓 2nd-year **Electronics and Communication Engineering** student at **NIT Durgapur**
+* 🎓 3nd-year **Electronics and Communication Engineering** student at **NIT Durgapur**
 * 🤖 Currently diving into **Machine Learning** and AI, applying my algorithmic background to data
 * ⚙️ Wrapping up a summer internship in instrumentation at **IOCL Haldia**
 * 🔬 Experienced in **VLSI Design**, **Digital Signal Processing**, and complex problem-solving
